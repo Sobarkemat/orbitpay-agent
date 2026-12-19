@@ -1,0 +1,25 @@
+Funding accounts via Friendbot if needed (testnet)...
+Agent account : GDAMR5LBCGFPPGLVJ47UUS6VOXV3OA4IK3FE3IBDVZWRKC26VXT3U5IP
+Balance       : 10000 XLM
+
+1) Guarded payment from an Indonesian instruction
+   status=executed tx=8933ec679638c0b829c20c1563920b308e821dd12f0c8b95b24e91ff21ea582a
+   https://stellar.expert/explorer/testnet/tx/8933ec679638c0b829c20c1563920b308e821dd12f0c8b95b24e91ff21ea582a
+
+2) Atomic split payroll: 90 XLM to 3 workers, one transaction
+   status=executed each=30 XLM tx=20a52559201305f150e39934d4b4ddebc84ceb1b5c771915948f93c8f0a78bf2
+   https://stellar.expert/explorer/testnet/tx/20a52559201305f150e39934d4b4ddebc84ceb1b5c771915948f93c8f0a78bf2
+
+3) Claimable payment to an account that does not exist yet
+   status=executed tx=712f79b94fa4a8e99a784901759a81ae12966f2995da6ad8655dec6bfe6c0d08
+   https://stellar.expert/explorer/testnet/tx/712f79b94fa4a8e99a784901759a81ae12966f2995da6ad8655dec6bfe6c0d08
+   newcomer claimed it: tx=57db8cf48ca030ba842b8456b4e9c4a82212309ae9a4ee7f6cbd1f2e14c45ea5
+   https://stellar.expert/explorer/testnet/tx/57db8cf48ca030ba842b8456b4e9c4a82212309ae9a4ee7f6cbd1f2e14c45ea5
+
+4) Guardrails refuse an over-limit instruction (no signature)
+   status=blocked
+   [BLOCK] total 99999 XLM exceeds agent policy limit 500 XLM
+   [BLOCK] needs 99999 XLM + 2 reserve, balance is 9870 XLM
+
+Final agent balance: 9870 XLM
+Demo complete — all transactions are on Stellar testnet.
